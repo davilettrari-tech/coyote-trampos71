@@ -1,0 +1,7 @@
+name = "coyote-trampos71"
+compatibility_date = "2026-08-27"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "coyote-trampos-db"
+database_id = "6c215376-21fc-48c1-9f8e-557801e4b67d"
